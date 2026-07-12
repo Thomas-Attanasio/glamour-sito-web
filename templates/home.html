@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+
+{% block title %} Home | Glamour {% endblock %}
+
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+{% endblock %}
+
+
+{% block content %}
+    <h1>Benvenuti da Glamour</h1>
+    <p>Il tuo stile, la nostra passione.</p>
+{% endblock %}
