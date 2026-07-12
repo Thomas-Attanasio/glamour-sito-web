@@ -9,7 +9,7 @@ def index():
     return render_template('home.html')
 
 
-@app.route('prenota')
+@app.route('/prenota')
 def prenota():
     return render_template('booking.html')
 
